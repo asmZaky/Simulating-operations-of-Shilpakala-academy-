@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.final_project.dashBoardController"
+            prefHeight="650.0" prefWidth="1000.0">
+
+    <children>
+
+        <!-- Navigation Bar -->
+
+        <Pane prefHeight="70.0" prefWidth="1000.0">
+            <children>
+
+                <Label layoutX="400.0" layoutY="15.0"
+                       text="Shilpakala Academy"/>
+
+                <Label layoutX="370.0" layoutY="40.0"
+                       text="Management System Dashboard"/>
+
+            </children>
+        </Pane>
+
+        <Separator layoutY="70.0" prefWidth="1000.0"/>
+
+
+        <!-- Side Panel -->
+
+        <Pane layoutY="72.0"
+              prefHeight="578.0" prefWidth="180.0">
+
+            <children>
+
+                <Label layoutX="40.0" layoutY="20.0"
+                       text="Navigation Menu"/>
+
+                <Button layoutX="15.0" layoutY="60.0"
+                        prefWidth="150.0" prefHeight="35.0"
+                        onAction="#showHomeOA"
+                        text="Home"/>
+
+                <Button layoutX="15.0" layoutY="110.0"
+                        prefWidth="150.0" prefHeight="35.0"
+                        onAction="#showInstructorOA"
+                        text="Instructor"/>
+
+                <Button layoutX="15.0" layoutY="160.0"
+                        prefWidth="150.0" prefHeight="35.0"
+                        onAction="#showStudentOA"
+                        text="Student"/>
+
+                <Button layoutX="15.0" layoutY="510.0"
+                        prefWidth="150.0" prefHeight="35.0"
+                        onAction="#logoutOA"
+                        text="Logout"/>
+
+            </children>
+
+        </Pane>
+
+        <Separator layoutX="180.0" layoutY="72.0"
+                   orientation="VERTICAL"
+                   prefHeight="578.0"/>
+
+
+        <!-- Dashboard Heading -->
+
+        <Label layoutX="200.0" layoutY="90.0"
+               prefWidth="780.0"
+               alignment="CENTER"
+               text="Welcome to Dashboard"/>
+
+
+        <!-- User-3: Instructor -->
+
+        <Pane fx:id="instructorPane" layoutX="200.0" layoutY="130.0"
+              prefWidth="380.0" prefHeight="450.0">
+
+            <children>
+
+                <Label layoutX="0.0" layoutY="0.0"
+                       prefWidth="380.0"
+                       alignment="CENTER"
+                       text="User-3: Instructor"/>
+
+                <Separator layoutY="30.0"
+                           prefWidth="380.0"/>
+
+                <!-- Instructor Goal 1 -->
+
+                <Button layoutX="10.0" layoutY="45.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#manageClassScheduleOA"
+                        text="1. Manage Class Schedule"/>
+
+                <!-- Instructor Goal 2 -->
+
+                <Button layoutX="10.0" layoutY="95.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#conductTrainingSessionsOA"
+                        text="2. Conduct Training Sessions"/>
+
+                <!-- Instructor Goal 3 -->
+
+                <Button layoutX="10.0" layoutY="145.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#recordStudentAttendanceOA"
+                        text="3. Record Student Attendance"/>
+
+                <!-- Instructor Goal 4 -->
+
+                <Button layoutX="10.0" layoutY="195.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#uploadLearningMaterialsOA"
+                        text="4. Upload Learning Materials"/>
+
+            </children>
+
+        </Pane>
+
+
+        <Separator layoutX="590.0" layoutY="130.0"
+                   orientation="VERTICAL"
+                   prefHeight="450.0"/>
+
+
+        <!-- User-4: Student -->
+
+        <Pane fx:id="studentPane" layoutX="600.0" layoutY="130.0"
+              prefWidth="380.0" prefHeight="450.0">
+
+            <children>
+
+                <Label layoutX="0.0" layoutY="0.0"
+                       prefWidth="380.0"
+                       alignment="CENTER"
+                       text="User-4: Student"/>
+
+                <Separator layoutY="30.0"
+                           prefWidth="380.0"/>
+
+                <!-- Student Goal 1 -->
+
+                <Button layoutX="10.0" layoutY="45.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#accessLearningMaterialsOA"
+                        text="1. Access Learning Materials"/>
+
+                <!-- Student Goal 2 -->
+
+                <Button layoutX="10.0" layoutY="95.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#registerForCourseOA"
+                        text="2. Register for Course"/>
+
+                <!-- Student Goal 3 -->
+
+                <Button layoutX="10.0" layoutY="145.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#submitAssignmentOA"
+                        text="3. Submit Assignment"/>
+
+                <!-- Student Goal 4 -->
+
+                <Button layoutX="10.0" layoutY="195.0"
+                        prefWidth="360.0" prefHeight="40.0"
+                        onAction="#viewResultsOA"
+                        text="4. View Results and Feedback"/>
+
+            </children>
+
+        </Pane>
+
+
+        <!-- Footer -->
+
+        <Separator layoutX="200.0" layoutY="600.0"
+                   prefWidth="780.0"/>
+
+        <Label layoutX="200.0" layoutY="620.0"
+               prefWidth="780.0"
+               alignment="CENTER"
+               text="Shilpakala Academy Management System"/>
+
+    </children>
+
+</AnchorPane>

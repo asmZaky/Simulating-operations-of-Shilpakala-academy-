@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="519.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.final_project.Student.SubmitAssignmentController">
+   <children>
+      <Label layoutX="36.0" layoutY="14.0" text="Select Course" />
+      <Label layoutX="36.0" layoutY="45.0" text="Select Assignment" />
+      <Label layoutX="16.0" layoutY="73.0" prefHeight="30.0" prefWidth="110.0" text="Submission Deadline" />
+      <Label layoutX="36.0" layoutY="113.0" text="Assignment Instructions" />
+      <Label layoutX="36.0" layoutY="170.0" text="Submission Remarks" />
+      <ComboBox fx:id="selectCourseCB" layoutX="150.0" layoutY="10.0" prefWidth="150.0" promptText="Select Course" />
+      <ComboBox fx:id="selectAssignmentCB" layoutX="150.0" layoutY="41.0" prefWidth="150.0" promptText="Select Assignment" />
+      <TextField fx:id="submissionDeadlineTF" layoutX="148.0" layoutY="76.0" promptText="Submission Deadline" />
+      <TextField fx:id="assignmentInstructionsTF" layoutX="150.0" layoutY="118.0" promptText="Assignment Instructions" />
+      <TextField fx:id="submissionRemarksTF" layoutX="149.0" layoutY="175.0" promptText="Submission Remarks" />
+      <TableView fx:id="tableView" layoutX="34.0" layoutY="230.0" onSort="#tableView" prefHeight="200.0" prefWidth="554.0">
+        <columns>
+          <TableColumn fx:id="assignmentTV" prefWidth="210.40001678466797" text="Assignment" />
+          <TableColumn fx:id="dateTV" prefWidth="171.99996948242188" text="Date" />
+            <TableColumn fx:id="statusTV" prefWidth="173.60000610351562" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="101.0" layoutY="440.0" mnemonicParsing="false" onAction="#browseFileOA" text="Browse File" />
+      <Button layoutX="246.0" layoutY="440.0" mnemonicParsing="false" onAction="#submitAssignmentOA" text="Submit Assignment" />
+      <Button layoutX="420.0" layoutY="440.0" mnemonicParsing="false" onAction="#backOA" text="Back" />
+   </children>
+</AnchorPane>

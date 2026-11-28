@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="455.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.final_project.Instructor.ConductTrainingSessionsController">
+   <children>
+      <Label layoutX="57.0" layoutY="51.0" text="Assigned Class" />
+      <ComboBox fx:id="assignedClassCB" layoutX="207.0" layoutY="47.0" prefWidth="150.0" promptText="Assigned Class" />
+      <Label layoutX="57.0" layoutY="117.0" text="Class Time" />
+      <Label layoutX="57.0" layoutY="84.0" text="Course Name " />
+      <TextField fx:id="classTimeTF" layoutX="207.0" layoutY="108.0" promptText="Class Time" />
+      <Label layoutX="54.0" layoutY="180.0" text="Session Status" />
+      <Label layoutX="54.0" layoutY="148.0" prefHeight="18.0" prefWidth="62.0" text="Room Number" />
+      <TextField fx:id="roomNumberTF" layoutX="207.0" layoutY="144.0" promptText="Room Number" />
+      <TextField fx:id="sessionStatusTF" layoutX="207.0" layoutY="176.0" promptText="Session Status" />
+      <TableView fx:id="tableView" layoutX="42.0" layoutY="212.0" onSort="#tableView" prefHeight="154.0" prefWidth="394.0">
+        <columns>
+          <TableColumn fx:id="studentIDTV" prefWidth="127.20001983642578" text="Student ID" />
+            <TableColumn fx:id="nameTV" prefWidth="132.0" text="Name" />
+            <TableColumn fx:id="statusTV" prefWidth="132.79998779296875" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="31.0" layoutY="387.0" mnemonicParsing="false" onAction="#startSessionOA" text="Start Session" />
+      <Button layoutX="348.0" layoutY="390.0" mnemonicParsing="false" onAction="#backOA" text="Back" />
+      <Button layoutX="181.0" layoutY="387.0" mnemonicParsing="false" onAction="#CompleteSessionOA" text="Complete Session" />
+      <TextField fx:id="textFieldCN" layoutX="208.0" layoutY="80.0" promptText="Course Name" />
+   </children>
+</AnchorPane>

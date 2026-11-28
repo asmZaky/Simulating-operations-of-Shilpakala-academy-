@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="546.0" prefWidth="643.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.final_project.Instructor.sharelearningmaterialsController">
+   <children>
+      <ComboBox fx:id="selectCourseCB" layoutX="258.0" layoutY="42.0" prefWidth="150.0" promptText="Select Course" />
+      <Label layoutX="60.0" layoutY="46.0" text="Select Course" />
+      <TextField fx:id="materialTitleTF" layoutX="259.0" layoutY="82.0" promptText="Material Title" />
+      <Label layoutX="60.0" layoutY="86.0" text="Material Title" />
+      <TextField fx:id="pathTF" layoutX="259.0" layoutY="124.0" promptText="File Path" />
+      <Label layoutX="60.0" layoutY="126.0" text="File Path " />
+      <TextArea fx:id="materialDescriptionTF" layoutX="234.0" layoutY="161.0" prefHeight="55.0" prefWidth="200.0" promptText="Material Description" />
+      <Label layoutX="60.0" layoutY="171.0" text="Material Description" />
+      <TableView fx:id="tableView" layoutX="32.0" layoutY="231.0" prefHeight="146.0" prefWidth="451.0">
+        <columns>
+          <TableColumn fx:id="titleTV" prefWidth="156.80005645751953" text="Title" />
+          <TableColumn fx:id="fileTV" prefWidth="129.59991455078125" text="File" />
+            <TableColumn fx:id="dateTV" prefWidth="164.800048828125" text="Date" />
+        </columns>
+      </TableView>
+      <Button layoutX="69.0" layoutY="412.0" mnemonicParsing="false" onAction="#browseFileOA" text="Browse File" />
+      <Button layoutX="223.0" layoutY="412.0" mnemonicParsing="false" onAction="#uploadMaterialOA" text="Upload Material" />
+      <Button layoutX="380.0" layoutY="412.0" mnemonicParsing="false" onAction="#backOA" text="Back" />
+   </children>
+</AnchorPane>
